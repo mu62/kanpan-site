@@ -149,28 +149,31 @@ def add_category_nav(body):
     return "".join(parts).replace("</h1>", "</h1>\n" + nav, 1) + TOP_BTN
 
 def add_guide_nav(body):
-    """h2(章)ごとに、配下のh3/h4(項目)へのリンクを導入文の直後に出す。"""
+    """h2〜h5の見出しを、親子関係が分かる階層リストの目次にして導入文の直後に出す。"""
     parts = re.split(r"(<h[2345]>.*?</h[2345]>)", body)
     n = 0
-    groups = []  # [(id, title, [(id, label)])]
+    items = []  # (level, id, title)
     for k, p in enumerate(parts):
         m = re.fullmatch(r"<h([2345])>(.*?)</h[2345]>", p)
         if not m:
             continue
-        lvl, inner = m.group(1), m.group(2)
+        lvl, inner = int(m.group(1)), m.group(2)
         n += 1
         parts[k] = f'<h{lvl} id="sec-{n}">{inner}</h{lvl}>'
-        title = re.sub("<.*?>", "", inner).strip()
-        if lvl == "2":
-            groups.append((f"sec-{n}", title, []))
-        elif groups:
-            groups[-1][2].append((f"sec-{n}", title))
-    toc = "".join(
-        f'<div class="toc-group"><a class="toc-cat" href="#{cid}">{ct}</a>'
-        + ('<div class="toc-items">' + "".join(f'<a href="#{iid}">{t}</a>' for iid, t in items) + "</div>" if items else "")
-        + "</div>"
-        for cid, ct, items in groups)
-    nav = f'<nav class="toc" id="toc" aria-label="ページ内目次"><p class="toc-title">知りたい項目をタップ</p>{toc}</nav>'
+        items.append((lvl, f"sec-{n}", re.sub("<.*?>", "", inner).strip()))
+    html_, stack = "", []  # stack: 開いているulの見出しレベル
+    for lvl, iid, title in items:
+        while stack and stack[-1] > lvl:
+            html_ += "</li></ul>"
+            stack.pop()
+        if stack and stack[-1] == lvl:
+            html_ += "</li>"
+        else:
+            html_ += "<ul>"
+            stack.append(lvl)
+        html_ += f'<li><a href="#{iid}">{title}</a>'
+    html_ += "</li></ul>" * len(stack)
+    nav = f'<nav class="toc outline" id="toc" aria-label="ページ内目次"><p class="toc-title">目次（タップで移動）</p>{html_}</nav>'
     out = "".join(parts)
     out = re.sub(r"(</h1>\s*<p>.*?</p>)", lambda m: m.group(1) + "\n" + nav, out, count=1, flags=re.S)
     return out + TOP_BTN
