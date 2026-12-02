@@ -91,7 +91,7 @@ table.facts th{width:8.5em;background:var(--panel);white-space:nowrap;vertical-a
 .guide h2[id],.guide h5[id],.guide h3[id],.guide h4[id]{scroll-margin-top:96px}
 .guide img[src$="guide-signboard.jpg"]{max-width:min(100%,360px)}
 .guide .toc.outline ul{list-style:none;margin:0;padding-left:0}
-.guide .toc.outline ul ul{padding-left:1.1em;margin:.1em 0 .2em;border-left:2px solid var(--line);margin-left:.3em}
+.guide .toc.outline ul ul{padding-left:1.4em;margin:.1em 0 .2em}
 .guide .toc.outline li{margin:.15em 0;line-height:1.7}
 .guide .toc.outline a{color:var(--ink);text-decoration:none}
 .guide .toc.outline a:hover{color:var(--accent);text-decoration:underline}
