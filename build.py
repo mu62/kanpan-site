@@ -150,11 +150,11 @@ def add_category_nav(body):
 
 def add_guide_nav(body):
     """h2(章)ごとに、配下のh3/h4(項目)へのリンクを導入文の直後に出す。"""
-    parts = re.split(r"(<h[234]>.*?</h[234]>)", body)
+    parts = re.split(r"(<h[2345]>.*?</h[2345]>)", body)
     n = 0
     groups = []  # [(id, title, [(id, label)])]
     for k, p in enumerate(parts):
-        m = re.fullmatch(r"<h([234])>(.*?)</h[234]>", p)
+        m = re.fullmatch(r"<h([2345])>(.*?)</h[2345]>", p)
         if not m:
             continue
         lvl, inner = m.group(1), m.group(2)
