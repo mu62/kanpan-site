@@ -79,3 +79,12 @@ html{scroll-behavior:smooth}
 .more{text-align:right;font-size:.9rem;margin:.2em 0 0}
 table.facts th{width:8.5em;background:var(--panel);white-space:nowrap;vertical-align:top}
 @media(max-width:480px){table.facts th{width:6.5em;white-space:normal}}
+
+/* guide */
+.guide .toc-title{margin:0 0 .6em;font-size:.85rem;color:var(--muted)}
+.guide .toc-cat{margin-bottom:.1em}
+.guide .toc-group>.toc-cat+.toc-items{margin-top:.35em}
+.guide h2{background:var(--panel);border:0;border-left:5px solid var(--accent);border-radius:4px;padding:.45em .8em;margin-top:2.4em}
+.guide h3{border-left:3px solid var(--accent);padding-left:.6em;margin-top:2em}
+.guide h4{color:var(--accent);margin-top:1.4em}
+.guide h2[id],.guide h3[id],.guide h4[id]{scroll-margin-top:96px}

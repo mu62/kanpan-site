@@ -110,6 +110,8 @@ document.querySelectorAll('.gal').forEach(function(g){
 
 # h2（カテゴリ）への目次を冒頭に出すページ
 CATEGORY_NAV = {"equipment"}
+# 章(h2)・項目(h3/h4)への目次を、導入文の直後に出すページ
+GUIDE_NAV = {"guide"}
 
 TOP_BTN = """<a class="to-toc" href="#toc" hidden>↑ 目次へ</a>
 <script>
@@ -146,6 +148,33 @@ def add_category_nav(body):
     nav = f'<nav class="toc" id="toc" aria-label="備品目次">{toc}</nav>'
     return "".join(parts).replace("</h1>", "</h1>\n" + nav, 1) + TOP_BTN
 
+def add_guide_nav(body):
+    """h2(章)ごとに、配下のh3/h4(項目)へのリンクを導入文の直後に出す。"""
+    parts = re.split(r"(<h[234]>.*?</h[234]>)", body)
+    n = 0
+    groups = []  # [(id, title, [(id, label)])]
+    for k, p in enumerate(parts):
+        m = re.fullmatch(r"<h([234])>(.*?)</h[234]>", p)
+        if not m:
+            continue
+        lvl, inner = m.group(1), m.group(2)
+        n += 1
+        parts[k] = f'<h{lvl} id="sec-{n}">{inner}</h{lvl}>'
+        title = re.sub("<.*?>", "", inner).strip()
+        if lvl == "2":
+            groups.append((f"sec-{n}", title, []))
+        elif groups:
+            groups[-1][2].append((f"sec-{n}", title))
+    toc = "".join(
+        f'<div class="toc-group"><a class="toc-cat" href="#{cid}">{ct}</a>'
+        + ('<div class="toc-items">' + "".join(f'<a href="#{iid}">{t}</a>' for iid, t in items) + "</div>" if items else "")
+        + "</div>"
+        for cid, ct, items in groups)
+    nav = f'<nav class="toc" id="toc" aria-label="ページ内目次"><p class="toc-title">知りたい項目をタップ</p>{toc}</nav>'
+    out = "".join(parts)
+    out = re.sub(r"(</h1>\s*<p>.*?</p>)", lambda m: m.group(1) + "\n" + nav, out, count=1, flags=re.S)
+    return out + TOP_BTN
+
 def render(slug, label):
     if slug == "gallery":
         body = gallery_body()
@@ -164,6 +193,8 @@ def render(slug, label):
     body = re.sub(r'<img[^>]*?src="(img/[^"]+)"[^>]*?>', chk, body)
     if slug in CATEGORY_NAV:
         body = add_category_nav(body)
+    if slug in GUIDE_NAV:
+        body = f'<div class="guide">{add_guide_nav(body)}</div>'
     h1 = re.search(r"<h1>(.*?)</h1>", body)
     title = html.unescape(re.sub("<.*?>", "", h1.group(1))) if h1 else label
     nav = "".join(
