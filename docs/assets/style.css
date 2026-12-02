@@ -89,3 +89,4 @@ table.facts th{width:8.5em;background:var(--panel);white-space:nowrap;vertical-a
 .guide h4{color:var(--accent);margin-top:1.4em}
 .guide h5{font-size:.95rem;margin:1.2em 0 .3em;padding-left:.5em;border-left:2px solid var(--line)}
 .guide h2[id],.guide h5[id],.guide h3[id],.guide h4[id]{scroll-margin-top:96px}
+.guide img[src$="guide-signboard.jpg"]{max-width:min(100%,360px)}
