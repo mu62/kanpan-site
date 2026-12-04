@@ -60,8 +60,8 @@ def gallery_body():
     g = json.loads((SRC / "gallery.json").read_text(encoding="utf-8"))
     thumb = lambda i, w: f"https://drive.google.com/thumbnail?id={i}&sz=w{w}"
     out = ["<h1>写真ギャラリー</h1>", f"<p>{html.escape(g['intro'])}</p>"]
-    for sec in g["sections"]:
-        out.append(f"<h2>{html.escape(sec['title'])}</h2>")
+    for n, sec in enumerate(g["sections"], 1):
+        out.append(f'<h2 id="gal-{n}">{html.escape(sec["title"])}</h2>')
         out.append('<div class="gal"><button class="gal-btn prev" aria-label="前へ">‹</button>'
                    '<div class="gal-track">')
         for p in sec["photos"]:
