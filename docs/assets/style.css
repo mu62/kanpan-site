@@ -104,3 +104,6 @@ img[src$="spot-01.jpg"],img[src$="spot-02.jpg"],img[src$="ladder.jpg"]{max-width
 .guide img[src$="guide-sesame-lock.jpg"],.guide img[src$="guide-sesame-unlock.jpg"]{max-width:min(100%,440px)}
 
 .guide-video video{display:block;max-width:240px;width:100%;height:auto;border-radius:6px;margin:.6em 0}
+
+.subitem{margin:1em 0 1em .6em;padding-left:1em;border-left:3px solid #d8d2c8}
+.subitem h4{margin-top:.2em;font-size:.98rem}

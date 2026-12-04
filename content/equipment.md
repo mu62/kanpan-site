@@ -180,11 +180,15 @@
 ![ピクチャーレールにワイヤーフックを取り付けた例](img/picturerail.jpg)
 <!-- src: a5d923c3-b5fe-4ddc-a89b-22aeefe8bef2-1_all_38.jpg -->
 
+<div class="subitem" markdown="1">
+
 #### ワイヤーフック × 15セット
 ワイヤーの長さ：1.5m
 
 ![ピクチャーレール用ワイヤーフック](img/wirehook.jpg)
 <!-- src: スクリーンショット_2026-12-03_9.24.47.png -->
+
+</div>
 
 ### ダクトレール用スポットライト × 8個
 
