@@ -99,5 +99,5 @@ table.facts th{width:8.5em;background:var(--panel);white-space:nowrap;vertical-a
 .guide img[src$="guide-sesame.jpg"]{max-width:min(100%,260px)}
 .guide img[src$="guide-tuya.jpg"]{max-width:min(100%,260px)}
 img[src$="spot-01.jpg"],img[src$="spot-02.jpg"],img[src$="ladder.jpg"]{max-width:min(100%,340px)}
-.guide img[src$="guide-toilet.jpg"]{max-width:min(100%,300px)}
+.guide img[src$="guide-toilet.jpg"]{max-width:min(100%,380px)}
 .guide img[src$="guide-smoking.jpg"]{max-width:min(100%,340px)}
