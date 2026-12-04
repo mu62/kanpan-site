@@ -102,3 +102,5 @@ img[src$="spot-01.jpg"],img[src$="spot-02.jpg"],img[src$="ladder.jpg"]{max-width
 .guide img[src$="guide-toilet.jpg"]{max-width:min(100%,380px)}
 .guide img[src$="guide-smoking.jpg"]{max-width:min(100%,340px)}
 .guide img[src$="guide-sesame-lock.jpg"],.guide img[src$="guide-sesame-unlock.jpg"]{max-width:min(100%,440px)}
+
+.guide-video video{display:block;max-width:240px;width:100%;height:auto;border-radius:6px;margin:.6em 0}

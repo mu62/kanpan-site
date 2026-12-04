@@ -120,6 +120,13 @@
 ![貸出スマートフォンのホーム画面。赤枠が「Tuya」アプリ](img/guide-tuya.jpg)
 <!-- src: Screenshot_20261202-195652_Trebuchet.jpg -->
 
+### スポットライトの取り付け
+
+ダクトレール用スポットライトは、次の動画のようにレールへ取り付けます。
+
+<div class="guide-video"><video src="assets/img/guide-spotlight.mp4" poster="assets/img/guide-spotlight-poster.jpg" autoplay loop muted playsinline preload="auto" aria-label="スポットライトをダクトレールに取り付ける動画"></video></div>
+<!-- src: PXL_20261123_123149289.mp4 -->
+
 ### エアコン
 
 エアコン操作は下の画像に示すコントローラーをお使いください。利用後はスイッチOFFをお願いします。
@@ -131,9 +138,9 @@
 
 Wi-Fi情報は上の画像に示す場所に掲示しております。
 
-## 7. 展示・吊り下げの重量制限
+## 7. ピクチャーレール・吊りフックの重量制限
 
-ピクチャーレール、ダクトレールに吊り下げる際は、次の重量制限を守ってください。
+作品などを吊り下げる際は、次の重量制限を守ってください。
 
 - **ピクチャーレール**：35cmごとに30kgまで
 - **ダクトレール用吊りフック**：1個あたり5kgまで
