@@ -46,10 +46,20 @@
 
 ### 備品バッグ
 
-貸出備品のうち、**ダクトレール用スポットライト、ダクトレール用吊りフック、ピクチャーレール＆ワイヤーフックセット、貸出用スマートフォン、3口延長コード**に加えて、清掃用の**ゴミ袋**と**ウェットティッシュ**も、黒いメッシュの「備品バッグ」にまとめて入れてあります。ご利用時はバッグから取り出してお使いください。退室時は、貸出備品をすべてバッグに戻していただきます（下の「退室」のステップ1をご覧ください）。
+次の7点は、黒いメッシュの「備品バッグ」にまとめて入れてあります。ご利用時はバッグから取り出してお使いください。退室時は、貸出備品をすべてバッグに戻していただきます（下の「退室」のステップ1をご覧ください）。
 
 ![備品バッグ（黒いメッシュのバッグ）](img/guide-bag.jpg)
 <!-- src: PXL_20261207_054907763.jpg -->
+
+<div class="bag-items">
+<figure><img src="img/spot-01.jpg" alt="ダクトレール用スポットライト"><figcaption>ダクトレール用スポットライト</figcaption></figure>
+<figure><img src="img/hook-1.jpg" alt="ダクトレール用吊りフック"><figcaption>ダクトレール用吊りフック</figcaption></figure>
+<figure><img src="img/wirehook.jpg" alt="ピクチャーレール＆ワイヤーフックセット"><figcaption>ピクチャーレール＆ワイヤーフックセット</figcaption></figure>
+<figure><img src="img/ph-01.jpg" alt="貸出用スマートフォン"><figcaption>貸出用スマートフォン</figcaption></figure>
+<figure><img src="img/cord.jpg" alt="3口延長コード"><figcaption>3口延長コード</figcaption></figure>
+<figure><figcaption>ゴミ袋（清掃用）</figcaption></figure>
+<figure><figcaption>ウェットティッシュ（清掃用）</figcaption></figure>
+</div>
 
 ### 一時外出時の施錠
 

@@ -105,3 +105,9 @@ img[src$="spot-01.jpg"],img[src$="spot-02.jpg"],img[src$="ladder.jpg"]{max-width
 
 .guide-video video{display:block;max-width:240px;width:100%;height:auto;border-radius:6px;margin:.6em 0}
 
+
+.bag-items{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin:1em 0}
+.bag-items figure{margin:0;background:var(--panel);border-radius:6px;overflow:hidden}
+.bag-items img{width:100%;aspect-ratio:4/3;object-fit:cover;margin:0;border-radius:0}
+.bag-items figure:not(:has(img)){display:flex;align-items:center}
+.bag-items figcaption{padding:.5em .7em;font-size:.85rem;line-height:1.5}
