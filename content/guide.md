@@ -58,11 +58,11 @@
 <!-- src: PXL_20261207_054907763.jpg -->
 
 <div class="bag-items" id="bag-items">
-<figure><img src="img/spot-01.jpg" alt="ダクトレール用スポットライト"><figcaption>ダクトレール用スポットライト</figcaption></figure>
-<figure><img src="img/hook-1.jpg" alt="ダクトレール用吊りフック"><figcaption>ダクトレール用吊りフック</figcaption></figure>
-<figure><img src="img/wirehook.jpg" alt="ピクチャーレール＆ワイヤーフックセット"><figcaption>ピクチャーレール＆ワイヤーフックセット</figcaption></figure>
-<figure><img src="img/ph-01.jpg" alt="貸出用スマートフォン"><figcaption>貸出用スマートフォン</figcaption></figure>
-<figure><img src="img/cord.jpg" alt="3口延長コード"><figcaption>3口延長コード</figcaption></figure>
+<figure><img src="img/spot-01.jpg" alt="ダクトレール用スポットライト"><figcaption>ダクトレール用スポットライト<br>8個</figcaption></figure>
+<figure><img src="img/hook-1.jpg" alt="ダクトレール用吊りフック"><figcaption>ダクトレール用吊りフック<br>10個</figcaption></figure>
+<figure><img src="img/wirehook.jpg" alt="ピクチャーレール＆ワイヤーフックセット"><figcaption>ピクチャーレール＆ワイヤーフックセット<br>ワイヤーフック15セット</figcaption></figure>
+<figure><img src="img/ph-01.jpg" alt="貸出用スマートフォン"><figcaption>貸出用スマートフォン<br>1台</figcaption></figure>
+<figure><img src="img/cord.jpg" alt="3口延長コード"><figcaption>3口延長コード<br>1本</figcaption></figure>
 <figure><figcaption>ゴミ袋（清掃用）</figcaption></figure>
 <figure><figcaption>ウェットティッシュ（清掃用）</figcaption></figure>
 </div>
