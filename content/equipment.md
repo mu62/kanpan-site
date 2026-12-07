@@ -141,7 +141,7 @@
 **セット内容**
 
 - 15インチPAスピーカー（600W/8Ω）× 2台　管理番号：[SP-01/02]
-  ![PAスピーカー](img/ph-01.jpg)
+  ![PAスピーカー](img/sp-01.jpg)
   <!-- src: 7477.jpg -->
 - パワーアンプ × 1台　機種名：BEHRINGER [NX3000D](https://www.behringer.com/ja/products/0106-AAP)　管理番号：[AM-01]
   ![パワーアンプ 1](img/am-01-1.jpg)
