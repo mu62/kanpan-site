@@ -82,6 +82,11 @@ KANPANでは空間の価値を守るため、ご利用内容の事前審査を�
 <span>家具・音響設備（有料オプションあり）</span>
 </a>
 
+<a class="card" href="options.html">
+<strong>オプション</strong>
+<span>時間外利用・荷物・清掃・ケータリングなど</span>
+</a>
+
 <a class="card" href="faq.html">
 <strong>よくあるご質問</strong>
 <span>料金以外のご利用条件・持ち込み・内覧など</span>

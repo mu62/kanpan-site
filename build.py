@@ -22,6 +22,7 @@ PAGES = [
     ("guide", "ご利用ガイド"),
     ("terms", "利用規約"),
     ("equipment", "貸出備品"),
+    ("options", "オプション"),
     ("faq", "よくあるご質問"),
     ("gallery", "写真ギャラリー"),
 ]
@@ -109,7 +110,7 @@ document.querySelectorAll('.gal').forEach(function(g){
 </script>"""
 
 # h2（カテゴリ）への目次を冒頭に出すページ
-CATEGORY_NAV = {"equipment"}
+CATEGORY_NAV = {"equipment", "options"}
 # 章(h2)・項目(h3/h4)への目次を、導入文の直後に出すページ
 GUIDE_NAV = {"guide"}
 
