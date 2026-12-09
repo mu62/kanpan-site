@@ -141,10 +141,12 @@ def add_category_nav(body):
             if groups and not title.startswith("参考"):
                 paid = ' <span class="tag">有料</span>' if "有料" in title else ""
                 label = re.sub(r"\s*有料$", "", title)
-                groups[-1][2].append((f"item-{n3}", label + paid))
+                # 見出しが他ページへのリンクなら、目次もそのリンク先へ飛ばす
+                link = re.search(r'<a href="([^"#][^"]*)"', m.group(2))
+                groups[-1][2].append((link.group(1) if link else f"#item-{n3}", label + paid))
     toc = "".join(
         f'<div class="toc-group"><a class="toc-cat" href="#{cid}">{ct}</a><div class="toc-items">'
-        + "".join(f'<a href="#{iid}">{t}</a>' for iid, t in items) + "</div></div>"
+        + "".join(f'<a href="{href}">{t}</a>' for href, t in items) + "</div></div>"
         for cid, ct, items in groups)
     nav = f'<nav class="toc" id="toc" aria-label="備品目次">{toc}</nav>'
     # h1直後に導入文(<p>)があれば、その後ろに目次を置く
