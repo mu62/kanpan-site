@@ -72,6 +72,9 @@
 ### KOFUNEのウェルカムドリンク <span class="tag">有料</span>
 **1杯 500円（30枚から）**
 
+![KOFUNEのSAKE](img/food-sake.jpg)
+<!-- src: 8f0ee09a-2c77-4956-82c0-f9f0765e445d.png -->
+
 1階の[KOFUNE SAKE BREWERY](https://www.instagram.com/kofune.sake)のドリンクを、来場者へのウェルカムドリンクとしてご用意します。チケット1枚で、次のドリンクから1杯をお選びいただけます。
 
 - **KOFUNEのSAKE（60ml）**：醸造所で提供している10種類ほどのSAKEから、2〜3種類をピックアップしてご用意します
