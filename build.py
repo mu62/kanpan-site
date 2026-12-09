@@ -147,7 +147,8 @@ def add_category_nav(body):
         + "".join(f'<a href="#{iid}">{t}</a>' for iid, t in items) + "</div></div>"
         for cid, ct, items in groups)
     nav = f'<nav class="toc" id="toc" aria-label="備品目次">{toc}</nav>'
-    return "".join(parts).replace("</h1>", "</h1>\n" + nav, 1) + TOP_BTN
+    # h1直後に導入文(<p>)があれば、その後ろに目次を置く
+    return re.sub(r"(</h1>(?:\s*<p>.*?</p>)*)", lambda m: m.group(1) + "\n" + nav, "".join(parts), count=1, flags=re.S) + TOP_BTN
 
 def add_guide_nav(body):
     """h2〜h5の見出しを、親子関係が分かる階層リストの目次にして導入文の直後に出す。"""
