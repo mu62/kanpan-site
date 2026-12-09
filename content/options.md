@@ -70,9 +70,32 @@
 ## フード・ドリンク
 
 ### KOFUNEのウェルカムドリンク <span class="tag">有料</span>
-（内容確認中）
+1階の[KOFUNE SAKE BREWERY](https://www.instagram.com/kofune.sake)のドリンクを、来場者へのウェルカムドリンクとしてご用意します。
 
-1階の[KOFUNE SAKE BREWERY](https://www.instagram.com/kofune.sake)のお酒を、ウェルカムドリンクとしてご用意します。最新のSAKEのメニューは[こちら](https://mu62.github.io/kofune-pub-order/)をご確認ください。
+<div class="plans" markdown="1">
+<div class="plan" markdown="1">
+#### KOFUNEのSAKE
+**60ml：通常価格（90ml）の2/3**
+
+醸造所で提供している10種類ほどのSAKE（通常90ml 1,000円前後）から、2〜3種類をピックアップしてご用意します。
+</div>
+<div class="plan" markdown="1">
+#### SAKE以外
+**缶ビール 700円**
+
+**缶烏龍茶・缶コーラ・アップルジュース 各600円**
+</div>
+</div>
+
+<div class="callout" markdown="1">
+**ご利用の流れ**
+
+1. 主催者様から来場者へ、ウェルカムドリンクチケットをお渡しください。
+2. 来場者は1階のカウンターで、チケットと引き換えにドリンクを受け取ります。
+3. 提供したドリンクの代金は、ご利用最終日にまとめてご請求します。
+
+当日の体制を準備するため、お申し込み時にイベントのスケジュールと見込み来場者数をお知らせください。最新のSAKEのメニューは[こちら](https://mu62.github.io/kofune-pub-order/)をご確認ください。
+</div>
 
 ### ケータリング by W KITCHEN <span class="tag">有料</span>
 
